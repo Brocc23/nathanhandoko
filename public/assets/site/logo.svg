@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tgBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E40AF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="tgGem" x1="20" y1="14" x2="44" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="55%" stop-color="#7DD3FC" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#tgBg)" />
+  <path d="M32 10L50 18V32C50 43.2 42.1 51.4 32 54.5C21.9 51.4 14 43.2 14 32V18L32 10Z" fill="#0F172A" fill-opacity="0.28" stroke="#BAE6FD" stroke-width="2" />
+  <path d="M32 17L41 32L32 47L23 32L32 17Z" fill="url(#tgGem)" />
+  <path d="M32 17L36.5 32L32 47L27.5 32L32 17Z" fill="#FFFFFF" fill-opacity="0.45" />
+</svg>
